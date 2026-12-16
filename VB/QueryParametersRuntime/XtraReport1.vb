@@ -19,7 +19,7 @@ End Sub
 
 Private Sub BindToData()
     ' Create a data source with the required connection parameters.   
-    Dim connectionParameters As New Access97ConnectionParameters("../../Data/nwind.mdb", "", "")
+    Dim connectionParameters As New SQLiteConnectionParameters("Data\nwind.db", "")
     Dim ds As New SqlDataSource(connectionParameters)
 
     ' Create a query to access fields of the Products data table. 
